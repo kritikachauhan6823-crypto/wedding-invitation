@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>Sahil &amp; Amrin — Wedding Invitation</title>
+  <title>Sahil &amp; Amrin Wedding Invitation</title>
+  <meta property="og:title" content="Sahil &amp; Amrin Wedding Invitation" />
+  <meta property="og:description" content="Insha Allah • You are cordially invited to the Barat &amp; Walima of Sahil &amp; Amrin." />
+  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -1229,7 +1232,7 @@
       const brideFirst = weddingDetails.brideName.split(" ")[0];
       const brideFormatted = formatBrideScript(brideFirst);
 
-      document.title = `${groomFirst} & ${brideFirst} — Muslim Wedding Invitation`;
+      document.title = `${groomFirst} & ${brideFirst} Wedding Invitation`;
       document.getElementById("coverMonogram").textContent = `${groomFirst[0].toUpperCase()} | ${brideFirst[0].toUpperCase()}`;
       document.getElementById("coverCoupleNames").innerHTML = `${groomFirst} &amp; ${brideFormatted}`;
       document.getElementById("bookInsideNames").innerHTML = `${groomFirst}<br/>&amp;<br/>${brideFormatted}`;
