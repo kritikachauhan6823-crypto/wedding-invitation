@@ -1,17 +1,16 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
-  <title>Sahil &amp; Amrin — Royal Muslim Wedding Invitation</title>
+  <title>Sahil &amp; Amrin — Muslim Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      /* Royal Blush, Champagne, Deep Rose-Burgundy & Antique Gold Palette */
+      /* Blush, Champagne, Deep Rose-Burgundy & Antique Gold Palette */
       --wine-deep: #5E172A;
       --wine: #7D223B;
       --wine-soft: #9C3650;
@@ -26,13 +25,13 @@
       --text-dark: #33161E;
       --text-muted: #66424C;
 
-      --font-royal: 'Cinzel Decorative', serif;
+      --font-heading: 'Cinzel Decorative', serif;
       --font-display: 'Cinzel', serif;
       --font-script: 'Great Vibes', cursive;
       --font-serif: 'Cormorant Garamond', serif;
       --font-sans: 'Montserrat', sans-serif;
       --font-arabic: 'Amiri', serif;
-      --shadow-royal: 0 22px 55px rgba(94, 23, 42, 0.18);
+      --shadow-deep: 0 22px 55px rgba(94, 23, 42, 0.18);
       --shadow-card: 0 16px 40px rgba(94, 23, 42, 0.13);
     }
 
@@ -61,7 +60,7 @@
 
     /* CRISP CAPITAL 'A' FOR BRIDE NAME IN SCRIPT FONT */
     .cap-a {
-      font-family: var(--font-royal);
+      font-family: var(--font-heading);
       font-style: normal;
       font-weight: 700;
       font-size: 0.86em;
@@ -164,7 +163,7 @@
       position: absolute; inset: 0; border-radius: 4px 16px 16px 4px;
       background: linear-gradient(145deg, var(--ivory), var(--champagne));
       border: 2.5px solid var(--gold);
-      box-shadow: inset 0 0 28px rgba(200, 150, 62, 0.25), var(--shadow-royal);
+      box-shadow: inset 0 0 28px rgba(200, 150, 62, 0.25), var(--shadow-deep);
       display: flex; flex-direction: column; align-items: center; justify-content: center;
       padding: 22px 18px; text-align: center; color: var(--wine-deep); overflow: hidden;
     }
@@ -186,7 +185,6 @@
       transform: rotateY(180deg); background: linear-gradient(135deg, #6E1C32, #8B2944);
       border: 2px solid var(--gold); box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.25);
     }
-    /* Rich Royal Rose-Burgundy Book Cover with Gold Foil */
     .cover-front {
       background: linear-gradient(145deg, #8B2641 0%, #6D1B31 50%, #521223 100%);
       border: 2.5px solid var(--gold-light);
@@ -228,7 +226,7 @@
       border: 1px solid rgba(236, 208, 150, 0.45);
     }
     .cover-monogram span {
-      font-family: var(--font-royal); font-size: clamp(1.6rem, 5.5vw, 2.1rem); font-weight: 700;
+      font-family: var(--font-heading); font-size: clamp(1.6rem, 5.5vw, 2.1rem); font-weight: 700;
       background: linear-gradient(135deg, #FFFDF7, #ECD096, #C8963E);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent;
       letter-spacing: 2px; line-height: 1.1;
@@ -276,7 +274,7 @@
       font-weight: 700; margin-bottom: 10px;
     }
     .section-title {
-      font-family: var(--font-royal); font-size: clamp(1.65rem, 5.5vw, 2.9rem);
+      font-family: var(--font-heading); font-size: clamp(1.65rem, 5.5vw, 2.9rem);
       font-weight: 700; color: var(--wine-deep); line-height: 1.25; letter-spacing: 0.8px;
     }
     .section-title.light { color: var(--gold-shimmer); }
@@ -315,7 +313,7 @@
       padding: clamp(56px, 9vw, 80px) clamp(20px, 5vw, 58px) clamp(40px, 6vw, 60px); text-align: center;
       background: linear-gradient(180deg, rgba(255, 251, 246, 0.96) 0%, rgba(252, 240, 232, 0.94) 100%);
       border: 2.5px solid var(--gold); border-radius: 380px 380px 26px 26px;
-      box-shadow: var(--shadow-royal), inset 0 0 42px rgba(200, 150, 62, 0.16);
+      box-shadow: var(--shadow-deep), inset 0 0 42px rgba(200, 150, 62, 0.16);
       backdrop-filter: blur(10px);
     }
     .mughal-arch-card::before {
@@ -442,7 +440,7 @@
       border-radius: 8px; background: rgba(255, 255, 255, 0.68);
     }
     .std-badge { font-family: var(--font-display); font-size: clamp(0.72rem, 2.4vw, 0.82rem); letter-spacing: clamp(3px, 1vw, 5px); text-transform: uppercase; color: var(--wine); font-weight: 700; }
-    .std-date { font-family: var(--font-royal); font-size: clamp(1.2rem, 4.5vw, 2.05rem); color: var(--wine-deep); margin: 10px 0 8px; font-weight: 700; line-height: 1.3; }
+    .std-date { font-family: var(--font-heading); font-size: clamp(1.2rem, 4.5vw, 2.05rem); color: var(--wine-deep); margin: 10px 0 8px; font-weight: 700; line-height: 1.3; }
     .std-ceremony { font-family: var(--font-display); font-size: clamp(0.92rem, 2.8vw, 1.05rem); color: var(--gold-dark); letter-spacing: 2.5px; text-transform: uppercase; font-weight: 700; }
     .std-time { font-family: var(--font-display); font-size: clamp(1.18rem, 3.8vw, 1.35rem); color: var(--wine); margin: 6px 0; font-weight: 700; }
     .std-venue { font-family: var(--font-serif); font-size: clamp(1.06rem, 3.2vw, 1.2rem); color: var(--text-dark); margin-bottom: 18px; font-weight: 600; }
@@ -524,7 +522,7 @@
       box-shadow: 0 4px 12px rgba(94, 23, 42, 0.35);
     }
     .event-card-body { padding: 18px 20px 20px; flex: 1; display: flex; flex-direction: column; justify-content: space-between; text-align: center; }
-    .event-name { font-family: var(--font-royal); font-size: clamp(1.25rem, 4.5vw, 1.48rem); color: var(--wine-deep); margin-bottom: 4px; }
+    .event-name { font-family: var(--font-heading); font-size: clamp(1.25rem, 4.5vw, 1.48rem); color: var(--wine-deep); margin-bottom: 4px; }
     .event-datetime { font-family: var(--font-display); font-size: clamp(0.78rem, 2.5vw, 0.86rem); color: var(--gold-dark); letter-spacing: 1.2px; font-weight: 700; margin-bottom: 8px; }
     .event-desc { font-family: var(--font-serif); font-size: clamp(1rem, 3vw, 1.1rem); color: var(--text-dark); line-height: 1.45; margin-bottom: 10px; }
     .event-meta {
@@ -546,7 +544,7 @@
     .dot-btn { width: 10px; height: 10px; border-radius: 999px; border: none; background: rgba(125, 34, 59, 0.28); cursor: pointer; transition: all 0.35s ease; }
     .dot-btn.active { width: 28px; background: var(--wine-deep); }
 
-    /* SECTION 5: NIKAH DUA (RICH ROYAL ACCENT BAND) */
+    /* SECTION 5: NIKAH DUA */
     #special-nikah {
       min-height: 66dvh; display: flex; align-items: center; justify-content: center;
       text-align: center; background-color: var(--wine-deep);
@@ -573,7 +571,7 @@
     .walima-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(24px, 4vw, 48px); align-items: center; }
     .walima-photo-frame {
       position: relative; border-radius: 240px 240px 20px 20px; overflow: hidden;
-      border: 3px solid var(--gold); box-shadow: var(--shadow-royal); aspect-ratio: 4 / 4.6;
+      border: 3px solid var(--gold); box-shadow: var(--shadow-deep); aspect-ratio: 4 / 4.6;
     }
     .walima-photo-frame img { width: 100%; height: 100%; object-fit: cover; }
     .walima-photo-glow {
@@ -614,7 +612,7 @@
       font-family: var(--font-display); font-size: 0.68rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-shimmer);
     }
     .pin-animated { width: 48px; height: 48px; margin: 0 auto 10px; animation: pinBounce 2.2s ease-in-out infinite; filter: drop-shadow(0 6px 12px rgba(200, 150, 62, 0.45)); }
-    .venue-title { font-family: var(--font-royal); font-size: clamp(1.25rem, 4.2vw, 1.75rem); color: var(--wine-deep); margin-bottom: 6px; }
+    .venue-title { font-family: var(--font-heading); font-size: clamp(1.25rem, 4.2vw, 1.75rem); color: var(--wine-deep); margin-bottom: 6px; }
     .venue-date-line { font-family: var(--font-display); font-size: clamp(0.76rem, 2.5vw, 0.84rem); color: var(--gold-dark); font-weight: 700; letter-spacing: 1.2px; margin-bottom: 8px; }
     .venue-address { font-family: var(--font-serif); font-size: clamp(1.06rem, 3.2vw, 1.18rem); color: var(--text-dark); margin-bottom: 20px; font-weight: 600; }
     .location-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
@@ -640,7 +638,7 @@
       content: ""; position: absolute; inset: 8px;
       border: 1px dashed rgba(200, 150, 62, 0.55); border-radius: 14px; pointer-events: none;
     }
-    .family-card h3 { font-family: var(--font-royal); font-size: clamp(1.2rem, 4vw, 1.35rem); color: var(--wine-deep); margin-bottom: 6px; }
+    .family-card h3 { font-family: var(--font-heading); font-size: clamp(1.2rem, 4vw, 1.35rem); color: var(--wine-deep); margin-bottom: 6px; }
     .family-card .sub-lbl { font-family: var(--font-display); font-size: 0.68rem; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 16px; display: block; }
     .names-pill-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
     .name-pill {
@@ -652,7 +650,7 @@
       margin-top: 24px; padding: 26px 18px; border-radius: 20px;
       background: linear-gradient(135deg, var(--wine-deep), var(--wine));
       border: 1.5px solid var(--gold-light); text-align: center; color: var(--ivory);
-      box-shadow: var(--shadow-royal);
+      box-shadow: var(--shadow-deep);
     }
     .contact-strip h4 { font-family: var(--font-display); font-size: clamp(0.82rem, 2.6vw, 0.94rem); font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--gold-shimmer); margin-bottom: 6px; line-height: 1.45; }
     .contact-strip p { font-family: var(--font-serif); font-size: clamp(1.06rem, 3.2vw, 1.18rem); color: var(--champagne); margin-bottom: 16px; font-weight: 600; }
@@ -673,7 +671,7 @@
       border-top: 2px solid var(--gold);
     }
     .closing-box { max-width: 740px; margin: 0 auto; position: relative; z-index: 3; }
-    .closing-headline { font-family: var(--font-royal); font-size: clamp(1.5rem, 5.2vw, 2.65rem); color: var(--wine-deep); line-height: 1.3; margin-bottom: 14px; }
+    .closing-headline { font-family: var(--font-heading); font-size: clamp(1.5rem, 5.2vw, 2.65rem); color: var(--wine-deep); line-height: 1.3; margin-bottom: 14px; }
     .closing-sub { font-family: var(--font-serif); font-style: italic; font-size: clamp(1.1rem, 3.4vw, 1.52rem); color: var(--text-muted); margin-bottom: 22px; }
     .closing-love { font-family: var(--font-display); font-size: 0.74rem; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-dark); margin-bottom: 8px; }
     .closing-families { font-family: var(--font-display); font-size: clamp(1.1rem, 4vw, 1.8rem); letter-spacing: 2.5px; color: var(--wine-deep); font-weight: 700; }
@@ -915,7 +913,7 @@
           <div class="gold-divider"><span>✦</span></div>
         </div>
 
-        <div class="scroll-wrapper unrolled reveal" id="royalScroll">
+        <div class="scroll-wrapper unrolled reveal" id="inviteScroll">
           <div class="scroll-rod"></div>
 
           <div class="scroll-paper">
@@ -999,12 +997,12 @@
       <div class="container">
         <div class="walima-grid">
           <div class="walima-photo-frame reveal">
-            <img id="walimaImg" alt="Dawat-E-Walima Royal Reception Banquet" />
+            <img id="walimaImg" alt="Dawat-E-Walima Reception Banquet" />
             <div class="walima-photo-glow"></div>
           </div>
 
           <div class="walima-content reveal">
-            <span class="section-eyebrow">Royal Reception Feast</span>
+            <span class="section-eyebrow">Walima Reception Feast</span>
             <h2 class="section-title">Dawat-E-Walima</h2>
             <div class="gold-divider" style="margin-left:0;"><span>✦</span></div>
 
@@ -1173,13 +1171,13 @@
         {
           name: "Departure of Barat",
           badge: "Day 01 • Barat",
-          motif: "👑",
+          motif: "💐",
           date: "Sunday, 20 Dec 2026",
           time: "6:00 PM",
           venue: "New Radha Hari Garden, Dhanauli, Agra",
-          dressCode: "Royal Ethnic & Sherwani",
+          dressCode: "Traditional Ethnic & Sherwani",
           description: "Barat will depart from Radhe Wali Gali, Agra to New Radha Hari Garden, Dhanauli, Agra.",
-          image: "https://images.unsplash.com/photo-1585506942812-e72b29cef752?auto=format&fit=crop&w=1000&q=80"
+          image: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80"
         },
         {
           name: "Sacred Nikah",
@@ -1190,7 +1188,7 @@
           venue: "New Radha Hari Garden, Dhanauli, Agra",
           dressCode: "Blush, Ivory & Gold",
           description: "The solemnization of Nikah of Sahil Usmani & Amrin accompanied by Quranic recitations, duas, and family blessings.",
-          image: "https://images.unsplash.com/photo-1542816417-0983c9c9ad53?auto=format&fit=crop&w=1000&q=80"
+          image: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1000&q=80"
         },
         {
           name: "Dawat-E-Walima",
@@ -1200,8 +1198,8 @@
           time: "Dinner • 6:00 PM",
           venue: "Hotel Raj Inn, Jagner Road, Dhanauli, Agra",
           dressCode: "Festive Formal & Gold",
-          description: "A grand celebratory Walima feast celebrating the blessed union of Sahil & Amrin with dear family and friends.",
-          image: "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=80"
+          description: "A joyous celebratory Walima feast celebrating the blessed union of Sahil & Amrin with dear family and friends.",
+          image: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1000&q=80"
         }
       ]
     };
@@ -1231,7 +1229,7 @@
       const brideFirst = weddingDetails.brideName.split(" ")[0];
       const brideFormatted = formatBrideScript(brideFirst);
 
-      document.title = `${groomFirst} & ${brideFirst} — Royal Muslim Wedding Invitation`;
+      document.title = `${groomFirst} & ${brideFirst} — Muslim Wedding Invitation`;
       document.getElementById("coverMonogram").textContent = `${groomFirst[0].toUpperCase()} | ${brideFirst[0].toUpperCase()}`;
       document.getElementById("coverCoupleNames").innerHTML = `${groomFirst} &amp; ${brideFormatted}`;
       document.getElementById("bookInsideNames").innerHTML = `${groomFirst}<br/>&amp;<br/>${brideFormatted}`;
@@ -1397,10 +1395,10 @@
     openInviteBtn.addEventListener("click", openInvitation);
 
     /* SCROLL & COUNTDOWN */
-    const royalScroll = document.getElementById("royalScroll");
+    const inviteScroll = document.getElementById("inviteScroll");
     const tasselBtn = document.getElementById("tasselBtn");
     tasselBtn.addEventListener("click", () => {
-      const unrolled = royalScroll.classList.toggle("unrolled");
+      const unrolled = inviteScroll.classList.toggle("unrolled");
       tasselBtn.setAttribute("aria-expanded", String(unrolled));
       document.getElementById("tasselLabel").textContent = unrolled ? "Tap Tassel to Roll Up" : "Tap Tassel to Unroll Scroll";
       if (unrolled) spawnPetalBurst(14);
